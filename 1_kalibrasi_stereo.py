@@ -25,8 +25,8 @@ CALIB_INPUT_MODE = "LIVE_SEPARATE"
 
 # Pengaturan kamera live (untuk mode LIVE_SIDE_BY_SIDE / LIVE_SEPARATE)
 CAM_INDEX_SBS = 0              # Index kamera stereo side-by-side (tekan TAB di jendela live untuk ganti index)
-CAM_INDEX_LEFT = 1             # Index kamera kiri (ubah ke 1 jika 0 adalah webcam bawaan laptop)
-CAM_INDEX_RIGHT = 2            # Index kamera kanan (ubah ke 2 jika 0 adalah webcam bawaan laptop)
+CAM_INDEX_LEFT = 2             # Index kamera kiri (ubah ke 1 jika 0 adalah webcam bawaan laptop)
+CAM_INDEX_RIGHT = 1            # Index kamera kanan (ubah ke 2 jika 0 adalah webcam bawaan laptop)
 CAMERA_BACKEND = "AUTO"        # "AUTO", "DSHOW", atau "MSMF"
 CAMERA_FOURCC = "MJPG"         # "MJPG" (direkomendasikan untuk kamera USB stereo) atau None
 LIVE_FRAME_WIDTH = None        # Isi angka (mis. 1280) jika ingin memaksa lebar resolusi kamera, atau None
@@ -43,7 +43,7 @@ CALIB_RIGHT_DIR = "calib_right"
 CALIB_SBS_DIR = "calib_sbs"
 OUTPUT_PARAMS_FILE = "stereo_params.npz"
 
-RECTIFY_ALPHA = -1.0           # -1.0 = default seimbang; 0.0 = crop area hitam tepi; 1.0 = pertahankan semua FOV
+RECTIFY_ALPHA = 0.0           # -1.0 = default seimbang; 0.0 = crop area hitam tepi; 1.0 = pertahankan semua FOV
 MIN_VALID_PAIRS = 10           # Ambang rekomendasi jumlah pasangan gambar valid
 SHOW_CORNER_PREVIEW = True     # Tampilkan pratinjau deteksi sudut saat kalibrasi dari folder
 SHOW_LIVE_RECTIFY_PREVIEW = True  # Tampilkan kamera stereo hasil rektifikasi secara live setelah kalibrasi selesai

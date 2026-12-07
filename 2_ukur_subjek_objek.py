@@ -26,17 +26,17 @@ VIDEO_LEFT_PATH = "left.mp4"
 VIDEO_RIGHT_PATH = "right.mp4"
 
 # Pengaturan kamera live (untuk mode LIVE_SEPARATE / LIVE_SIDE_BY_SIDE)
-CAM_INDEX_LEFT = 1             # Sesuaikan dengan index kamera kiri saat kalibrasi
-CAM_INDEX_RIGHT = 2            # Sesuaikan dengan index kamera kanan saat kalibrasi
+CAM_INDEX_LEFT = 2             # Sesuaikan dengan index kamera kiri saat kalibrasi
+CAM_INDEX_RIGHT = 1            # Sesuaikan dengan index kamera kanan saat kalibrasi
 CAM_INDEX_SBS = 0              # Index kamera jika memakai LIVE_SIDE_BY_SIDE
 CAMERA_BACKEND = "AUTO"        # "AUTO", "DSHOW", atau "MSMF"
 CAMERA_FOURCC = "MJPG"         # "MJPG" atau None
 SAVE_LIVE_RECORDING = True     # Simpan rekaman live ke left.mp4 & right.mp4 (atau video_sbs.mp4)
 
 # Ukuran asli hasil pengukuran manual untuk evaluasi otomatis (cm)
-MANUAL_TINGGI_SUBJEK_CM = 170.0
-MANUAL_LEBAR_OBJEK_CM = 10.0
-MANUAL_TINGGI_OBJEK_CM = 7.0
+MANUAL_TINGGI_SUBJEK_CM = 175.0
+MANUAL_LEBAR_OBJEK_CM = 33.5
+MANUAL_TINGGI_OBJEK_CM = 44.5
 EVALUATION_CSV_PATH = "hasil_evaluasi.csv"
 
 # Parameter StereoSGBM (numDisparities harus kelipatan 16 dan > 0; blockSize ganjil)
